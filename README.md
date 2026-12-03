@@ -2,7 +2,8 @@
 
 A modern, responsive chair shop landing page built with React and Vite.
 
-🔗 **Live demo:** (https://lechair-shop.vercel.app/)
+🔗 **Live demo:** [lechair-shop.vercel.app](https://lechair-shop.vercel.app)
+
 ## ✨ Features
 
 - Fully responsive design (desktop, tablet and mobile)
