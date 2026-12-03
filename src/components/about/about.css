@@ -28,7 +28,7 @@
     transition: 0.4s ease-in-out cubic-bezier(0.075, 0.82, 0.165, 1);
 }
 .about-box:hover{
-    background: var(--whhite);
+    background: var(--white);
     box-shadow: 0 20px 21px -40px hsl(36, 100%, 65%, 0.1);
     transition: 0.4s ease-in-out cubic-bezier(0.075, 0.82, 0.165, 1);
 }
@@ -41,7 +41,7 @@
 }
 .about-box-data .about-box .about-icon svg{
     font-size: 3rem;
-    color: var(--whhite);
+    color: var(--white);
     background: var(--gradient);
     padding: 10px;
     border-radius: 5px;
