@@ -4,7 +4,7 @@ import "./chair.css";
 import "swiper/css";
 import "swiper/css/navigation";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation } from "swiper/modules";
+import { Navigation } from "swiper";
 import Chairdata from "../../assets/slider.json";
 
 const Chair = () => {
