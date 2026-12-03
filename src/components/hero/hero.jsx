@@ -2,7 +2,7 @@ import React from 'react'
 import './hero.css'
 import { IoIosArrowForward } from 'react-icons/Io';
 
-const hero = () => {
+const Hero = () => {
   return (
     <div>
         <section className="hero" id="hero">
@@ -61,4 +61,4 @@ const hero = () => {
   )
 };
 
-export default hero
+export default Hero

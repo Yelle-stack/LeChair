@@ -25,19 +25,19 @@
     padding: 15px;
     border-radius: 1rem;
     margin-top: 1.5rem;
-    transition: 0.4s ease-in-out cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition: 0.4s ease-in-out;
 }
 .about-box:hover{
     background: var(--white);
     box-shadow: 0 20px 21px -40px hsl(36, 100%, 65%, 0.1);
-    transition: 0.4s ease-in-out cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition: 0.4s ease-in-out;
 }
 .about-box:hover .box-title{
     background: linear-gradient(to right top, #ffb84a, #ff7411);
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
-    transition: 0.4s ease-in-out cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition: 0.4s ease-in-out;
 }
 .about-box-data .about-box .about-icon svg{
     font-size: 3rem;

@@ -1,7 +1,7 @@
 import React from 'react';
 import "./footer.css"
 
-const footer = () => {
+const Footer = () => {
   return (
     <div>
       <div className="footer container">
@@ -31,9 +31,9 @@ const footer = () => {
         </div>
 
       </div>
-      <p className="copyright">&copy; 2025 LaChair</p>
+      <p className="copyright">&copy; 2025 LeChair</p>
     </div>
   );
 };
 
-export default footer;
+export default Footer;

@@ -1,7 +1,7 @@
 import React, {useState, useEffect} from 'react'
 import "./header.css"
 
-const header = () => {
+const Header = () => {
      // Header Scroll Background Change
 const [hasScrolled, setHasScrolled] = useState(false);
 
@@ -58,4 +58,4 @@ const [hasScrolled, setHasScrolled] = useState(false);
   );
 };
 
-export default header
+export default Header

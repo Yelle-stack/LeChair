@@ -1,7 +1,7 @@
 import React from 'react';
 import "./contact.css";
 
-const contact = () => {
+const Contact = () => {
   return (
     <div>
       <section className="contact container" id="contact">
@@ -20,4 +20,4 @@ const contact = () => {
   );
 };
 
-export default contact;
+export default Contact;
