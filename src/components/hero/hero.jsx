@@ -1,6 +1,6 @@
 import React from 'react'
 import './hero.css'
-import { IoIosArrowForward } from 'react-icons/Io';
+import { IoIosArrowForward } from 'react-icons/io';
 
 const Hero = () => {
   return (
@@ -51,9 +51,9 @@ const Hero = () => {
                 </div>
             </div>
             <div className="hero-images">
-                <img src="./Home.png" className="main-img" alt="" />
-                <img src="./background.png" alt="" className="hero-bg-img" />
-                <img src="./Tag.png" alt="" className="tag-img" />
+                <img src="/Home.png" className="main-img" alt="" />
+                <img src="/background.png" alt="" className="hero-bg-img" />
+                <img src="/Tag.png" alt="" className="tag-img" />
             </div>
           </div>
         </section>
