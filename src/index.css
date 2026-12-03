@@ -64,6 +64,25 @@ section{
   -webkit-background-clip: text;
   color: transparent;
 }
+
+.heading{
+  font-family: var(--font-family-1);
+  color: var(--main-color);
+  font-size: 2.5rem;
+  font-weight: 400;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.btn{
+    display: inline-block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px -8px rgba(255, 116, 17, 0.6);
+}
+
 /* Responsive */
 @media (max-width: 1070px){
   .container{
@@ -78,11 +97,3 @@ section{
   }
 }
 
-.heading{
-  font-family: var(--font-family-1);
-  color: var(--main-color);
-  font-size: 2.5rem;
-  font-weight: 400;
-  text-align: center;
-  line-height: 1.2;
-}
